@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import { Menu, X, Zap, Github, Linkedin, Mail } from 'lucide-react';
-import Terminal from './components/Terminal';
+// import Terminal from './components/Terminal';
 import ProjectCard from './components/ProjectCard';
 import GlitchText from './components/GlitchText';
 import { PROJECTS } from './constants';
@@ -277,7 +277,7 @@ const Home: React.FC = () => {
       <Hero />
       <ProjectSection />
       <Footer />
-      <Terminal />
+      {/* <Terminal /> */}
     </div>
   );
 };
