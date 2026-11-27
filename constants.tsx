@@ -80,6 +80,35 @@ export const PROJECTS: Project[] = [
     tags: ['ESP32', 'Python ML', 'Flutter', 'Railway'],
     githubUrl: 'https://github.com/githarshgit/Smart-Garden',
     status: 'COMPLETED'
+  },
+  {
+    id: '06',
+    title: 'SANKET — NEURO-KINETIC & EMG SIGNAL ANALYSIS',
+    client: 'Biomedical IoT',
+    category: 'EMBEDDED / BIOMEDICAL',
+    description: 'A dual-core ESP32-S3 (Seeed XIAO) 550Hz binary data acquisition system for stress and biomarker analysis, capturing 6-axis IMU (ICM20600), EMG, GSR, and MAX30105 heart rate signals. Features hardware-timer interrupts, a lock-free SPMC ring buffer for zero-contention I2C sampling, batched SD binary logging, real-time Wi-Fi AP UDP streaming, OLED status telemetry, and Python utilities for binary-to-CSV conversion and frequency analysis.',
+    images: [
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img1.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img2.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img3.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img4.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img5.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img6.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img7.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img8.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img9.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img10.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img11.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img12.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img13.png',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img14.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img15.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img16.jpg',
+      'https://raw.githubusercontent.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker/main/assets/img17.jpg'
+    ],
+    tags: ['ESP32-S3', 'FreeRTOS', 'C++', 'Python'],
+    githubUrl: 'https://github.com/githarshgit/ESP32S-Sanket-Signal-Analysis-using-Neuro-Kinetic-Electromyographic-Tactile-Biomarker',
+    status: 'COMPLETED'
   }
 ];
 

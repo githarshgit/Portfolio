@@ -4,6 +4,15 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Project } from '../types';
 import { FileText, ChevronRight, ChevronLeft, Eye, X, Github } from 'lucide-react';
 
+const resolveImagePath = (src: string) => {
+  if (src.startsWith('http://') || src.startsWith('https://')) {
+    return src;
+  }
+  const baseUrl = import.meta.env.BASE_URL || '/';
+  const cleanSrc = src.startsWith('/') ? src.slice(1) : src;
+  return `${baseUrl}${cleanSrc}`;
+};
+
 interface ProjectCardProps {
   project: Project;
   index: number;
@@ -74,7 +83,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
 
             {/* Full Size Image - No Effects */}
             <img
-              src={project.images[currentImageIndex]}
+              src={resolveImagePath(project.images[currentImageIndex])}
               alt={`${project.title} - Image ${currentImageIndex + 1}`}
               className="max-w-full max-h-[85vh] object-contain"
               onClick={(e) => e.stopPropagation()}
@@ -146,7 +155,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
                     onClick={openLightbox}
                   >
                     <img
-                      src={project.images[currentImageIndex]}
+                      src={resolveImagePath(project.images[currentImageIndex])}
                       alt={`${project.title} - Image ${currentImageIndex + 1}`}
                       className="w-full h-[300px] md:h-[500px] object-contain bg-black/50"
                     />
